@@ -17,12 +17,24 @@ Built with **Python**, **Tkinter**, and **SQLite (WAL)** — upgraded with a mod
 [![Tests](https://img.shields.io/badge/Tests-28%20Passing%20(Core%20%2B%20GUI%20%2B%20CV)-059669?style=for-the-badge)](#-testing)
 
 <p>
-  <a href="https://github.com/madnanch/fyp-clothes-management-ai-vision/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-v2.0.0-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases v2.0.0" />
+  <a href="https://doi.org/10.5281/zenodo.25766644">
+    <img src="https://img.shields.io/badge/Preprint%20DOI-10.5281%2Fzenodo.25766644-2563EB?style=for-the-badge&logo=zenodo&logoColor=white" alt="Preprint DOI 10.5281/zenodo.25766644" />
+  </a>
+  &nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25766319">
+    <img src="https://img.shields.io/badge/Software%20DOI-10.5281%2Fzenodo.25766319-0F766E?style=for-the-badge&logo=zenodo&logoColor=white" alt="Software DOI 10.5281/zenodo.25766319" />
   </a>
   &nbsp;
   <a href="https://orcid.org/0009-0007-5295-5844">
     <img src="https://img.shields.io/badge/ORCID-0009--0007--5295--5844-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0007-5295-5844" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/madnanch/fyp-clothes-management-ai-vision/releases">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-v2.0.0-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases v2.0.0" />
+  </a>
+  &nbsp;
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge" alt="MIT License" />
   </a>
 </p>
 
@@ -453,6 +465,14 @@ pyinstaller main.spec
 ```
 
 The executable is generated at `dist/main.exe` with bundled UI assets and external portable folders (`models/`, `item_images/`, `backups/`, `logs/`, `receipts/`, `reports/`) kept beside the executable.
+
+---
+
+## 📖 Citation
+
+If you use this software, benchmark suite, or preprint in your research, please cite:
+
+> M. A. Saleem and Asadullah, *"Edge-Native Offline Computer Vision for Apparel Retail Operations: Zero-Shot Prompt Ensembling, Embedded SQLite Visual Retrieval, and CPU-Deterministic Real-Time Inspection,"* Dec. 29, 2026, Zenodo. **Preprint DOI:** [10.5281/zenodo.25766644](https://doi.org/10.5281/zenodo.25766644) | **Software DOI:** [10.5281/zenodo.25766319](https://doi.org/10.5281/zenodo.25766319).
 
 ---
 
