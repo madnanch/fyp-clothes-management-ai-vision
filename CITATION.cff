@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite it using the metadata from this file."
+type: software
+title: "Dolmen CMS v2.0: Edge-Native Offline Computer Vision for Apparel Retail Operations"
+version: "2.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/madnanch/fyp-clothes-management-ai-vision"
+abstract: >-
+  An air-gapped, CPU-viable desktop computer vision and retail management
+  platform unifying zero-shot OpenCLIP ViT-B-32 apparel tagging, embedded
+  SQLite3 WAL float32 content-based image retrieval (CBIR), ONNX-accelerated
+  YOLOv8n counter checkout, and unsupervised patch-based fabric defect
+  inspection with 28 automated verification tests and deterministic
+  reproducibility benchmarks.
+keywords:
+  - edge computer vision
+  - apparel retail automation
+  - content-based image retrieval
+  - prompt ensembling
+  - ONNX Runtime
+  - fabric defect inspection
+authors:
+  - family-names: "Saleem"
+    given-names: "Muhammad Adnan"
+    affiliation: "Department of Computer Science, Virtual University of Pakistan"
+    orcid: "https://orcid.org/0009-0007-5295-5844"
+  - family-names: "Asadullah"
+    affiliation: "Department of Computer Science, Virtual University of Pakistan"
